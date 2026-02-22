@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Random Quote</string>
+    <string name="new_quote_button">New Quote</string>
+    <string name="content_desc_quote_text">Quote text</string>
+    <string name="content_desc_author">Quote author</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.RandomQuoteApp" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- The Compose theme handles all colours; we just need a base window style -->
+    </style>
+</resources>
